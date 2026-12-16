@@ -48,7 +48,7 @@ func (c DocSettings) Validate() error {
 		return ErrInvalidCompanyID
 	}
 
-	hasCredentials := c.DocAddress != "" || c.DocSecret != "" || c.DocHeader != ""
+	hasCredentials := c.DocAddress != "" || c.DocSecret != ""
 	if hasCredentials {
 		if c.DocAddress == "" {
 			return ErrInvalidDocAddress
@@ -56,10 +56,6 @@ func (c DocSettings) Validate() error {
 
 		if c.DocSecret == "" {
 			return ErrInvalidDocSecret
-		}
-
-		if c.DocHeader == "" {
-			return ErrInvalidDocHeader
 		}
 
 		parsedURL, err := url.Parse(c.DocAddress)

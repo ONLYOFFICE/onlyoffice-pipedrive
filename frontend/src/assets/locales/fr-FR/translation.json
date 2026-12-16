@@ -62,7 +62,6 @@
     "settings.inputs.header": "En-tête JWT",
     "settings.inputs.header.hint": "Laissez vide pour utiliser l'en-tête par défaut",
     "settings.inputs.error.secret": "La clé secrète ONLYOFFICE Docs est obligatoire",
-    "settings.inputs.error.header": "L'en-tête JWT est obligatoire",
     "settings.inputs.demo": "Activer le mode démo",
     "settings.inputs.demo.description": "Il s'agit d'un serveur de test public ; veuillez ne pas l'utiliser pour des données privées ou sensibles. Le serveur sera disponible pendant une période de 30 jours.",
     "settings.inputs.plugins": "Activer les plugins",

@@ -62,7 +62,6 @@
     "settings.inputs.header": "Заголовок JWT",
     "settings.inputs.header.hint": "Оставьте пустым, чтобы использовать заголовок по умолчанию",
     "settings.inputs.error.secret": "Секретный ключ ONLYOFFICE Docs обязателен",
-    "settings.inputs.error.header": "Заголовок JWT обязателен",
     "settings.inputs.demo": "Включить режим демонстрации",
     "settings.inputs.demo.description": "Это общедоступный тестовый сервер; не используйте его для хранения конфиденциальных данных. Сервер будет доступен в течение 30 дней.",
     "settings.inputs.plugins": "Включить плагины",

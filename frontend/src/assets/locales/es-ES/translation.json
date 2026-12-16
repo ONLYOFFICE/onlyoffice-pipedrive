@@ -62,7 +62,6 @@
     "settings.inputs.header": "Encabezado JWT",
     "settings.inputs.header.hint": "Déjelo en blanco para usar el encabezado predeterminado",
     "settings.inputs.error.secret": "La clave secreta de ONLYOFFICE Docs es obligatoria",
-    "settings.inputs.error.header": "El encabezado JWT es obligatorio",
     "settings.inputs.demo": "Habilitar Modo de demostración",
     "settings.inputs.demo.description": "Este es un servidor de prueba público; no lo use para datos privados o confidenciales. El servidor estará disponible durante un período de 30 días.",
     "settings.inputs.plugins": "Habilitar plugins",

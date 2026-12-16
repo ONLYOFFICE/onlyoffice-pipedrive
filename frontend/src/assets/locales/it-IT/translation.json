@@ -62,7 +62,6 @@
     "settings.inputs.header": "Intestazione JWT",
     "settings.inputs.header.hint": "Lascia vuoto per usare l'intestazione predefinita",
     "settings.inputs.error.secret": "La chiave segreta ONLYOFFICE Docs è obbligatoria",
-    "settings.inputs.error.header": "L'intestazione JWT è obbligatoria",
     "settings.inputs.demo": "Abilita modalità demo",
     "settings.inputs.demo.description": "Questo è un server di test pubblico; non utilizzarlo per dati privati o sensibili. Il server sarà disponibile per un periodo di 30 giorni.",
     "settings.inputs.plugins": "Abilita plugin",

@@ -184,7 +184,7 @@ export const SettingsPage: React.FC = () => {
 
   const handleSettings = async () => {
     if (sdk) {
-      const hasCredentials = address && secret && header;
+      const hasCredentials = address && secret;
       const canSave = hasCredentials || isDemoValid();
 
       if (!canSave) {
@@ -380,15 +380,6 @@ export const SettingsPage: React.FC = () => {
             <div className="pl-5 pr-5">
               <OnlyofficeInput
                 text={t("settings.inputs.header", "JWT Header")}
-                valid={
-                  !header || header.trim() === ""
-                    ? demoEnabled && isDemoValid()
-                    : true
-                }
-                errorText={
-                  t("settings.inputs.error.header", "JWT Header is required") ||
-                  "JWT Header is required"
-                }
                 hintText={t(
                   "settings.inputs.header.hint",
                   "Leave blank to use default header",
@@ -396,7 +387,6 @@ export const SettingsPage: React.FC = () => {
                 disabled={saving}
                 value={header}
                 onChange={(e) => setHeader(e.target.value)}
-                required
               />
             </div>
             <div className="pl-5 pr-5 mt-4">

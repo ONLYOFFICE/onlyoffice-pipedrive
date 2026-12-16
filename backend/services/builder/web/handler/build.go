@@ -255,7 +255,7 @@ func (c ConfigHandler) processConfig(user response.UserResponse, req request.Bui
 			docs.DocSecret = c.onlyoffice.Onlyoffice.Demo.DocumentServerSecret
 			docs.DocHeader = c.onlyoffice.Onlyoffice.Demo.DocumentServerHeader
 		} else {
-			if docs.DocAddress == "" || docs.DocSecret == "" || docs.DocHeader == "" {
+			if docs.DocAddress == "" || docs.DocSecret == "" {
 				c.logger.Debugf("no settings found and demo mode not valid")
 				return ErrNoSettingsFound
 			}

@@ -583,7 +583,7 @@ func (c *ApiController) BuildCheckSettings() http.HandlerFunc {
 			return
 		}
 
-		hasCredentials := docs.DocAddress != "" && docs.DocSecret != "" && docs.DocHeader != ""
+		hasCredentials := docs.DocAddress != "" && docs.DocSecret != ""
 		hasDemoMode := docs.DemoEnabled && (docs.DemoStarted.IsZero() || docs.DemoStarted.After(time.Now().AddDate(0, 0, -30)))
 
 		rw.Write(response.SettingsConfiguredResponse{Configured: hasCredentials || hasDemoMode}.ToJSON())

@@ -62,7 +62,6 @@
     "settings.inputs.header": "JWT-Header",
     "settings.inputs.header.hint": "Leer lassen, um den Standard-Header zu verwenden",
     "settings.inputs.error.secret": "ONLYOFFICE Docs-Geheimschlüssel ist erforderlich",
-    "settings.inputs.error.header": "JWT-Header ist erforderlich",
     "settings.inputs.demo": "Demo-Modus aktivieren",
     "settings.inputs.demo.description": "Dies ist ein öffentlicher Testserver. Bitte verwenden Sie ihn nicht für private, sensible Daten. Der Server ist für einen Zeitraum von 30 Tagen verfügbar.",
     "settings.inputs.plugins": "Plugins aktivieren",

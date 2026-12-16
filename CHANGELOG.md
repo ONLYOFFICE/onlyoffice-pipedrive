@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+## Changed
+- the JWT header is no longer required in the settings
+
 ## 1.2.1
 ## Changed
 - update AI Auto Fill Plugin

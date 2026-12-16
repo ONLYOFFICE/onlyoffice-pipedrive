@@ -62,7 +62,6 @@
     "settings.inputs.header": "JWTヘッダー",
     "settings.inputs.header.hint": "空白のままにするとデフォルトのヘッダーが使用されます",
     "settings.inputs.error.secret": "ONLYOFFICE Docsのシークレットキーは必須です",
-    "settings.inputs.error.header": "JWTヘッダーは必須です",
     "settings.inputs.demo": "デモモードを有効にする",
     "settings.inputs.demo.description": "これは公開テストサーバーです。個人の機密データには使用しないでください。サーバーは30日間利用可能です。",
     "settings.inputs.plugins": "プラグインを有効にする",

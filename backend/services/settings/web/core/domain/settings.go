@@ -72,7 +72,7 @@ func (u *DocSettings) Validate() error {
 		}
 	}
 
-	hasCredentials := u.DocAddress != "" && u.DocSecret != "" && u.DocHeader != ""
+	hasCredentials := u.DocAddress != "" && u.DocSecret != ""
 	if hasCredentials {
 		url, err := url.Parse(u.DocAddress)
 		if err != nil {
@@ -110,7 +110,7 @@ func (u *DocSettings) Validate() error {
 		u.DemoEnabled = false
 	}
 
-	partialCredentials := u.DocAddress != "" || u.DocSecret != "" || u.DocHeader != ""
+	partialCredentials := u.DocAddress != "" || u.DocSecret != ""
 	if partialCredentials {
 		if u.DocAddress == "" {
 			return &InvalidModelFieldError{
@@ -124,14 +124,6 @@ func (u *DocSettings) Validate() error {
 			return &InvalidModelFieldError{
 				Model:  "Docserver",
 				Field:  "Document Secret",
-				Reason: "Required when other credentials are provided",
-			}
-		}
-
-		if u.DocHeader == "" {
-			return &InvalidModelFieldError{
-				Model:  "Docserver",
-				Field:  "Document Header",
 				Reason: "Required when other credentials are provided",
 			}
 		}
