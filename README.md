@@ -1,6 +1,6 @@
 # ONLYOFFICE app for Pipedrive
 
-Work on deal documents without leaving Pipedrive. This integration adds [ONLYOFFICE Docs](https://www.onlyoffice.com/docs) to your [Pipedrive](https://www.pipedrive.com/) deals so you can create, edit, and co-author office documents — all saved back to Pipedrive in real time.
+Work on deal documents without leaving Pipedrive. This integration adds [ONLYOFFICE Docs](https://www.onlyoffice.com/docs) to your [Pipedrive](https://www.pipedrive.com/) deals so you can create, edit, and co-author office documents — all saved back to Pipedrive.
 
 <!-- Banner -->
 <p align="center">
@@ -24,23 +24,25 @@ To be able to work with office files within Pipedrive, you will need an instance
 
 You can install free Community version of ONLYOFFICE Docs or scalable Enterprise Edition.
 
-To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx) for Debian, Ubuntu, or derivatives.
+To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu) for Debian, Ubuntu, or derivatives.
 
 To install Enterprise Edition, follow the instructions [here](https://helpcenter.onlyoffice.com/docs/installation/enterprise).
 
 Community Edition vs Enterprise Edition comparison can be found [here](#onlyoffice-docs-editions).
 
-### ONLYOFFICE Docs Cloud
+### Cloud
 
-To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration).
+To get ONLYOFFICE Docs Connect, [get started here](https://www.onlyoffice.com/signup).
 
 ## App installation and configuration ⚙️
 
 You can add the ONLYOFFICE app from the [Pipedrive App Marketplace](https://www.pipedrive.com/en/marketplace/app/onlyoffice/ab1362af3cc9f7be).
 
-Once done, go to the ONLYOFFICE app settings page (**Tools and Integrations -> Marketplace apps -> ONLYOFFICE**) and enter the name of the server with ONLYOFFICE Docs installed in the *Document Server Address* field.
+Each user needs to install the app under their own Pipedrive account: click **Authorize**, then **Allow and Install**. Until a user does this, the ONLYOFFICE section does not appear in their deals. The ONLYOFFICE Docs connection settings are shared by the whole company, so they only need to be configured once by an administrator.
 
-JWT is enabled by default and the secret key is generated automatically to restrict the access to the editors and for security reasons and data integrity. You can specify your own *Document Server Secret* on the settings page. In the ONLYOFFICE Docs [config file](https://api.onlyoffice.com/docs/docs-api/additional-api/signature/), specify the same secret key to enable the validation.
+To configure the app, go to the ONLYOFFICE app settings page (**Tools and apps -> Installed apps -> ONLYOFFICE -> Settings**) and enter the URL of your ONLYOFFICE Docs server in the *ONLYOFFICE Docs address* field.
+
+JWT is enabled by default and the secret key is generated automatically to restrict the access to the editors and for security reasons and data integrity. You can specify your own *ONLYOFFICE Docs secret key* on the settings page. In the ONLYOFFICE Docs [config file](https://api.onlyoffice.com/docs/docs-api/additional-api/signature/), specify the same secret key to enable the validation.
 
 ## App usage
 
@@ -48,7 +50,9 @@ The app allows working with office documents directly within the Pipedrive front
 
 You can create and upload text documents, spreadsheets, and presentations within your Pipedrive Deals. Just click the corresponding button (**Create or upload document**) in the ONLYOFFICE Documents section.
 
-To edit the created files, reach to the **ONLYOFFICE Documents** section and open the needed document by clicking the pencil icon. Everyone who has access to the deal can open the file for editing. You can also collaborate on documents in real time together with your colleagues.
+To edit the created files, reach to the **ONLYOFFICE Documents** section and open the needed document by clicking the pencil icon. Everyone who has access to the deal and has installed the app can open the file for editing. You can also collaborate on documents in real time together with your colleagues.
+
+When everyone has closed the editor, the changes are saved to the deal as a new file with a version number in its name. The original file stays unchanged. For example, after you edit `Contract.docx`, the deal also contains `Contract (1).docx`. If you then edit `Contract (1).docx`, the result is saved as `Contract (2).docx`. To continue working on the latest version, open the file with the highest number.
 
 ## ONLYOFFICE Docs editions
 
@@ -62,7 +66,7 @@ The table below will help you to make the right choice.
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
 | | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubPipedrive#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubPipedrive#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices?utm_source=github&utm_medium=cpc&utm_campaign=GitHubPipedrive)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubPipedrive)  |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
 | **Support** | **Community Edition** | **Enterprise Edition** |
@@ -144,4 +148,4 @@ The table below will help you to make the right choice.
 
 * **🐞 Found a bug?** Please report it by creating an [issue](https://github.com/ONLYOFFICE/onlyoffice-pipedrive/issues).
 * **❓ Have a question?** Ask our community and developers on the [ONLYOFFICE Forum](https://community.onlyoffice.com).
-* **👨‍💻 Need help for developers?** Check our [API documentation](https://api.onlyoffice.com).
+* **👨‍💻 Need help for developers?** Check our [API documentation](https://api.onlyoffice.com)
